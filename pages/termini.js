@@ -21,11 +21,11 @@ export default function Termini() {
         <p>Utilizzando FrigoRadar accetti questi termini.</p>
 
         <h2>Descrizione del servizio</h2>
-        <p>FrigoRadar è un'app per la gestione dell'inventario alimentare domestico, disponibile su <a href="https://app.frigoradar.it">app.frigoradar.it</a>. Offre un piano Free e un abbonamento PRO a pagamento.</p>
-        <p>Nel piano Free le funzioni che usano l'intelligenza artificiale (riconoscimento da foto, ricette) hanno un numero limitato di crediti a settimana; l'aggiunta di prodotti con il codice a barre o a mano non ha limiti. Con PRO le funzioni AI non hanno limite di crediti settimanali.</p>
+        <p>FrigoRadar è un'app per la gestione dell'inventario alimentare domestico, disponibile su <a href="https://app.frigoradar.it">app.frigoradar.it</a>. Per usarla sul web serve l'abbonamento PRO a pagamento, dopo una prova gratuita di 7 giorni.</p>
+        <p>Le funzioni che usano l'intelligenza artificiale (riconoscimento da foto e da scontrino, ricette) sono disponibili solo con l'abbonamento PRO. Nelle app per iPhone e Android, finché non sarà possibile abbonarsi dall'app, restano gratuite le funzioni senza intelligenza artificiale.</p>
 
-        <h2>Prova PRO di 7 giorni</h2>
-        <p>Ogni nuovo account riceve 7 giorni di funzioni PRO gratis. La prova non richiede carta di pagamento, finisce da sola e non si trasforma in un abbonamento.</p>
+        <h2>Prova gratuita di 7 giorni</h2>
+        <p>Ogni nuovo account sull'app web riceve 7 giorni di prova gratuita di tutte le funzioni, tranne quelle con intelligenza artificiale. La prova non richiede carta di pagamento, finisce da sola e non si trasforma in un abbonamento. Finita la prova, per continuare a usare l'app web serve l'abbonamento PRO: i tuoi dati restano salvati e dal profilo puoi sempre esportarli o eliminare l'account.</p>
 
         <h2>Abbonamento PRO: prezzi e pagamento</h2>
         <ul>
