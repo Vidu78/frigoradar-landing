@@ -32,7 +32,6 @@ export default function Privacy() {
           <li><strong>OpenStreetMap (Overpass API, server in Germania)</strong> (supermercati vicini) — riceve dal nostro server solo la posizione arrotondata a circa 100 metri, mai il tuo indirizzo IP né il tuo account</li>
           <li><strong>Open Food Facts</strong> (database prodotti) — quando scansioni un codice a barre l'app lo contatta direttamente: riceve il codice del prodotto e il tuo indirizzo IP, nessun dato dell'account</li>
           <li><strong>Pollinations</strong> (immagini illustrative delle ricette) — l'app lo contatta direttamente: riceve il titolo della ricetta e il tuo indirizzo IP</li>
-          <li><strong>Google Fonts</strong> (caratteri tipografici dell'app) — l'app li scarica da Google, che riceve il tuo indirizzo IP</li>
           <li><strong>Stripe</strong> (pagamenti abbonamento PRO) — gestisce direttamente i dati della carta, non transitano mai dai nostri server</li>
           <li><strong>Google Analytics</strong> (statistiche di questo sito) — si attiva solo se è configurato e dopo il tuo consenso esplicito</li>
         </ul>
