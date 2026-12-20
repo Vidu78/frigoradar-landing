@@ -1,10 +1,6 @@
 // pages/privacy.js
 import SEO from "../components/SEO";
 
-// Dati che solo il titolare puo' fornire: restano visibili finche' non vengono compilati.
-function DaCompletare({ children }) {
-  return <mark style={{ background: "#FFE08A", color: "#000", padding: "0 4px" }}>[DA COMPLETARE: {children}]</mark>;
-}
 
 export default function Privacy() {
   return (
@@ -14,7 +10,7 @@ export default function Privacy() {
         <h1>Privacy Policy</h1>
         <p>Ultimo aggiornamento: 20 dicembre 2026</p>
         <h2>Titolare del trattamento</h2>
-        <p>Vincenzo Durante, persona fisica, residente in <DaCompletare>indirizzo</DaCompletare>. Codice fiscale: DRNVCN78T22F915N. Contatti: <a href="mailto:info@vincenzodurante.it">info@vincenzodurante.it</a>, <a href="mailto:privacy@frigoradar.it">privacy@frigoradar.it</a>.</p>
+        <p>Vincenzo Durante, persona fisica, residente in Via Fiume 9/c, 70015 Noci (BA). Codice fiscale: DRNVCN78T22F915N. Contatti: <a href="mailto:info@vincenzodurante.it">info@vincenzodurante.it</a>, <a href="mailto:privacy@frigoradar.it">privacy@frigoradar.it</a>.</p>
         <h2>Dati raccolti</h2>
         <p>FrigoRadar raccoglie: indirizzo email (per l'account), dati sui prodotti alimentari che inserisci nell'inventario (nome, categoria, date), foto scattate per il riconoscimento AI, e dati tecnici minimi per il funzionamento delle notifiche push.</p>
         <h2>Foto e scontrini</h2>

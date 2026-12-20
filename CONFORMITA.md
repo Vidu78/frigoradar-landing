@@ -3,7 +3,7 @@
 Data: 20/12/2026 · metodo: skill `conformita-sito`, lettura del codice della landing e dell'app (`pwa-app`), pagine e header live con `curl`, build locale aperta con Obscura.
 Per l'app (`app.frigoradar.it`) vedi `pwa-app/CONFORMITA.md`.
 
-> Non è un parere legale. Ciò che non è certo resta **DA VERIFICARE**. Sulle pagine resta un solo segnaposto visibile: `[DA COMPLETARE: indirizzo]` (Termini e Privacy).
+> Non è un parere legale. Ciò che non è certo resta **DA VERIFICARE**. Nessun segnaposto sulle pagine: indirizzo fornito dal titolare il 20/12/2026.
 
 ---
 
@@ -38,7 +38,7 @@ Per l'app (`app.frigoradar.it`) vedi `pwa-app/CONFORMITA.md`.
 
 1. **Vendita senza P.IVA**: vendere un abbonamento ricorrente come persona fisica (attività abituale) va verificato con il **commercialista**, insieme a IVA, ricevute e dati del D.Lgs. 70/2003.
 2. **Testo del recesso** (Termini, sezione "Diritto di recesso"): scritto sul Codice del Consumo (14 giorni, avvio immediato su richiesta, rimborso proporzionale, modulo tipo) → **da far verificare al commercialista** (e/o a un legale). Manca anche la raccolta della richiesta espressa di avvio immediato al checkout: oggi è solo nei Termini (vedi `pwa-app/CONFORMITA.md`, punto 3, `consent_collection`).
-3. **Indirizzo** del venditore e titolare: non fornito, sulle pagine resta `[DA COMPLETARE: indirizzo]` (il D.Lgs. 70/2003 chiede un indirizzo geografico).
+3. ~~Indirizzo del venditore~~: fornito il 20/12/2026 (Via Fiume 9/c, 70015 Noci BA), inserito in Termini e Privacy.
 4. **Disdetta "a fine periodo"** e "nessun rimborso parziale": vero solo se il portale clienti Stripe è configurato con "annulla a fine periodo". Controllare in Stripe Dashboard → Impostazioni → Portale clienti.
 5. **Basi giuridiche** dei trattamenti (account, email di promemoria, statistiche) non scritte nell'informativa: le sceglie il titolare.
 6. **Piano Gemini** (gratuito o a pagamento) e paese di trattamento di foto e scontrini; su quella base completare la voce Gemini e i trasferimenti extra-UE (Google, Vercel, Brevo, Stripe, Pollinations).

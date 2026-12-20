@@ -1,10 +1,6 @@
 // pages/termini.js
 import SEO from "../components/SEO";
 
-// Dati che solo il titolare puo' fornire: restano visibili finche' non vengono compilati.
-function DaCompletare({ children }) {
-  return <mark style={{ background: "#FFE08A", color: "#000", padding: "0 4px" }}>[DA COMPLETARE: {children}]</mark>;
-}
 
 export default function Termini() {
   return (
@@ -16,7 +12,7 @@ export default function Termini() {
 
         <h2>Chi fornisce il servizio</h2>
         <p>
-          FrigoRadar è fornito da Vincenzo Durante, persona fisica, residente in <DaCompletare>indirizzo</DaCompletare>.
+          FrigoRadar è fornito da Vincenzo Durante, persona fisica, residente in Via Fiume 9/c, 70015 Noci (BA).
           Codice fiscale: DRNVCN78T22F915N.
           Contatti: <a href="mailto:info@vincenzodurante.it">info@vincenzodurante.it</a>.
         </p>
