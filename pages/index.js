@@ -4,7 +4,7 @@ import SEO from "../components/SEO";
 const softwareAppJsonLd = {
   "@context": "https://schema.org", "@type": "SoftwareApplication", name: "FrigoRadar",
   applicationCategory: "LifestyleApplication", operatingSystem: "iOS, Android",
-  description: "App gratuita per gestire il frigo: scanner barcode e foto AI, alert scadenze, ricette regionali italiane con scaling porzioni.",
+  description: "App gratuita per gestire il frigo: scanner barcode e foto AI, avvisi sulle scadenze, ricette d'ispirazione regionale italiana. Abbonamento PRO opzionale.",
   offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" },
 };
 
@@ -17,10 +17,10 @@ export default function Home() {
         <p>FrigoRadar scansiona automaticamente i tuoi prodotti con l'intelligenza artificiale, ti avvisa prima che scadano e ti suggerisce ricette italiane con quello che hai già in casa.</p>
         <h2>Come funziona</h2>
         <ul>
-          <li>Scansiona barcode o scatta una foto: l'AI riconosce il prodotto in 2 secondi</li>
-          <li>Ricevi una notifica 5 giorni prima della scadenza</li>
-          <li>Trova ricette regionali italiane in base a cosa hai nel frigo, con porzioni scalabili automaticamente</li>
-          <li>La lista della spesa si aggiorna da sola quando finisci uno stock</li>
+          <li>Scansiona il codice a barre o scatta una foto: l'AI riconosce il prodotto</li>
+          <li>Ricevi un avviso prima che i prodotti scadano</li>
+          <li>Trova ricette d'ispirazione regionale italiana in base a cosa hai nel frigo</li>
+          <li>La lista della spesa ti suggerisce i prodotti che hai finito</li>
         </ul>
         <a href="https://app.frigoradar.it" style={{ display: "inline-block", padding: "14px 28px", background: "#2ECC71", color: "#0B3D3B", borderRadius: 12, fontWeight: 700, textDecoration: "none", marginTop: 24 }}>Apri l'app gratis</a>
         <h2 style={{ marginTop: 48 }}>Perché ridurre gli sprechi alimentari conta</h2>
