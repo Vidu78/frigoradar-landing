@@ -1,5 +1,5 @@
 // pages/sitemap.xml.js
-const STATIC_PAGES = ["", "/come-funziona", "/ricette", "/privacy", "/termini", "/blog",
+const STATIC_PAGES = ["", "/ricette", "/privacy", "/termini", "/blog",
   "/blog/ridurre-sprechi-alimentari", "/blog/scadenza-vs-tmc", "/blog/conservazione-verdure-frigo"];
 
 function generateSiteMap() {
@@ -7,7 +7,7 @@ function generateSiteMap() {
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   ${STATIC_PAGES.map((path) => `
   <url>
-    <loc>https://frigoradar.app${path}</loc>
+    <loc>https://frigoradar.it${path}</loc>
     <changefreq>weekly</changefreq>
     <priority>${path === "" ? "1.0" : "0.7"}</priority>
   </url>`).join("")}
