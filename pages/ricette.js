@@ -20,7 +20,7 @@ export default function Ricette() {
   return (
     <>
       <SEO title="Ricette italiane con quello che hai in frigo — FrigoRadar" description="Ricette regionali italiane pensate per usare gli ingredienti che hai già in casa prima che scadano." path="/ricette" jsonLd={jsonLd} />
-      <main style={{ maxWidth: 780, margin: "0 auto", padding: "48px 24px", fontFamily: "system-ui" }}>
+      <main style={{ maxWidth: 780, margin: "0 auto", padding: "48px 24px" }}>
         <h1>Ricette con quello che hai in frigo</h1>
         <p>Esempi di ricette regionali italiane. Nell'app FrigoRadar l'AI ne propone altre in base a quello che hai in frigo.</p>
         {recipes.map((r) => (

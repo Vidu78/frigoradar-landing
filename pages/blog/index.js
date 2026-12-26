@@ -11,13 +11,13 @@ export default function BlogIndex() {
   return (
     <>
       <SEO title="Blog — Consigli su sprechi alimentari e conservazione | FrigoRadar" description="Articoli pratici su come ridurre gli sprechi alimentari, leggere le scadenze correttamente e conservare il cibo più a lungo." path="/blog" />
-      <main style={{ maxWidth: 720, margin: "0 auto", padding: "48px 24px", fontFamily: "system-ui" }}>
+      <main style={{ maxWidth: 720, margin: "0 auto", padding: "48px 24px" }}>
         <h1>Blog FrigoRadar</h1>
         <p>Consigli pratici per sprecare meno cibo e gestire meglio la spesa di casa.</p>
         {posts.map((p) => (
           <article key={p.slug} style={{ marginTop: 28, borderTop: "1px solid #eee", paddingTop: 20 }}>
             <a href={`/blog/${p.slug}`} style={{ textDecoration: "none", color: "#0B3D3B" }}><h2 style={{ marginBottom: 4 }}>{p.title}</h2></a>
-            <p style={{ color: "#888", fontSize: 13 }}>{new Date(p.date).toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" })}</p>
+            <p style={{ color: "#4a5a4f", fontSize: 13 }}>{new Date(p.date).toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" })}</p>
             <p>{p.excerpt}</p>
           </article>
         ))}

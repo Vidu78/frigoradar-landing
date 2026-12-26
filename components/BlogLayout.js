@@ -9,10 +9,10 @@ export default function BlogLayout({ title, description, path, publishDate, chil
   return (
     <>
       <SEO title={`${title} — Blog FrigoRadar`} description={description} path={path} jsonLd={jsonLd} />
-      <main style={{ maxWidth: 720, margin: "0 auto", padding: "48px 24px", fontFamily: "system-ui", lineHeight: 1.7 }}>
-        <a href="/blog" style={{ color: "#2ECC71", fontSize: 14 }}>&larr; Torna al blog</a>
+      <main style={{ maxWidth: 720, margin: "0 auto", padding: "48px 24px", lineHeight: 1.7 }}>
+        <a href="/blog" style={{ color: "#1e5e43", fontSize: 14 }}>&larr; Torna al blog</a>
         <h1 style={{ marginTop: 16 }}>{title}</h1>
-        <p style={{ color: "#888", fontSize: 13 }}>{new Date(publishDate).toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" })}</p>
+        <p style={{ color: "#4a5a4f", fontSize: 13 }}>{new Date(publishDate).toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" })}</p>
         {children}
       </main>
     </>

@@ -6,7 +6,7 @@ export default function Termini() {
   return (
     <>
       <SEO title="Termini di Servizio — FrigoRadar" description="Condizioni d'uso dell'app FrigoRadar e condizioni di vendita dell'abbonamento PRO." path="/termini" />
-      <main style={{ maxWidth: 780, margin: "0 auto", padding: "48px 24px", fontFamily: "system-ui", lineHeight: 1.6 }}>
+      <main style={{ maxWidth: 780, margin: "0 auto", padding: "48px 24px", lineHeight: 1.6 }}>
         <h1>Termini di Servizio</h1>
         <p>Ultimo aggiornamento: 20 dicembre 2026</p>
 

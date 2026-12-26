@@ -1,5 +1,13 @@
 # CONFORMITA.md — landing FrigoRadar (frigoradar.it)
 
+## 26/12/2026: nuova pagina iniziale
+
+- Contatore proprio senza cookie, descritto in `pages/privacy.js` («Statistiche delle visite»); il frigo di prova non invia i prodotti toccati.
+- Nessuna recensione, numero di utenti o risparmio dichiarato. Prezzi e prova uguali a `pages/termini.js`. Schermate vere dell'app con dati di esempio.
+- Giorni del frigo di prova: stime prudenti, con l'avviso che etichetta e indicazioni del produttore vincono sempre.
+- Font serviti dal sito (nessuna chiamata a Google Fonts). Titolare e contatti in fondo e nell'informativa.
+- Accessibilità: un solo h1, pulsanti con `aria-pressed`, risultato annunciato (`aria-live`), focus visibile, movimento ridotto rispettato, nessuno scorrimento orizzontale a 320 px.
+
 Data: 20/12/2026 · metodo: skill `conformita-sito`, lettura del codice della landing e dell'app (`pwa-app`), pagine e header live con `curl`, build locale aperta con Obscura.
 Per l'app (`app.frigoradar.it`) vedi `pwa-app/CONFORMITA.md`.
 

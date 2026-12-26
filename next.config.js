@@ -1,5 +1,5 @@
 /** @type {import('next').NextConfig} */
-const CSP = "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com https://*.supabase.co; frame-ancestors 'none'";
+const CSP = "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://cruscotto-fawn.vercel.app https://www.google-analytics.com https://*.supabase.co; frame-ancestors 'none'";
 
 module.exports = {
   reactStrictMode: true,

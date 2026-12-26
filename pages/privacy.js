@@ -6,9 +6,9 @@ export default function Privacy() {
   return (
     <>
       <SEO title="Privacy Policy — FrigoRadar" description="Come FrigoRadar raccoglie, usa e protegge i tuoi dati personali." path="/privacy" />
-      <main style={{ maxWidth: 780, margin: "0 auto", padding: "48px 24px", fontFamily: "system-ui", lineHeight: 1.6 }}>
+      <main style={{ maxWidth: 780, margin: "0 auto", padding: "48px 24px", lineHeight: 1.6 }}>
         <h1>Privacy Policy</h1>
-        <p>Ultimo aggiornamento: 20 dicembre 2026</p>
+        <p>Ultimo aggiornamento: 26 dicembre 2026</p>
         <h2>Titolare del trattamento</h2>
         <p>Vincenzo Durante, persona fisica, residente in Via Fiume 9/c, 70015 Noci (BA). Codice fiscale: DRNVCN78T22F915N. Contatti: <a href="mailto:info@vincenzodurante.it">info@vincenzodurante.it</a>, <a href="mailto:privacy@frigoradar.it">privacy@frigoradar.it</a>.</p>
         <h2>Dati raccolti</h2>
@@ -36,7 +36,9 @@ export default function Privacy() {
           <li><strong>Google Analytics</strong> (statistiche di questo sito) — si attiva solo se è configurato e dopo il tuo consenso esplicito</li>
         </ul>
         <h2>Cookie e memoria del browser</h2>
-        <p>Questo sito salva nel tuo browser solo la tua scelta sui cookie (voce "cookie_consent"). Se le statistiche sono attive e accetti, Google Analytics imposta i propri cookie; se rifiuti, non viene caricato nulla. Puoi cambiare idea in qualsiasi momento con il link "Preferenze cookie" in fondo a ogni pagina.</p>
+        <p>Questo sito salva nel tuo browser solo la tua scelta sui cookie (voce "cookie_consent"). Se le statistiche sono attive e accetti, Google Analytics imposta i propri cookie; se rifiuti, non viene caricato nulla. Puoi cambiare idea in qualsiasi momento con il link "Preferenze cookie" in fondo a ogni pagina. L'app, dopo il primo accesso, ricorda nel browser che hai già un account (voce "frigoradar_conosciuto"), per aprirti "Accedi" invece della registrazione.</p>
+        <h2>Statistiche delle visite</h2>
+        <p>Su questo sito e sulla pagina di accesso dell'app aperta dal browser un nostro contatore registra pagina vista, sito di provenienza, tipo di dispositivo, secondi di permanenza, pulsante toccato e paese, regione e città approssimativi ricavati dall'indirizzo IP. Non usa cookie e non salva l'indirizzo IP: serve solo a calcolare un codice che cambia ogni giorno, per non contare due volte la stessa persona. I prodotti che tocchi nel frigo di prova restano nella pagina e non vengono inviati. Non conta nulla dentro l'app e si spegne se nel browser attivi «Non tenere traccia». Lo facciamo per nostro legittimo interesse, capire se il sito è chiaro: puoi opporti scrivendo a info@vincenzodurante.it.</p>
         <h2>I tuoi diritti (GDPR)</h2>
         <p>Puoi richiedere accesso, rettifica o cancellazione dei tuoi dati scrivendo a info@vincenzodurante.it (o a privacy@frigoradar.it), oppure eliminare l'account direttamente dalle impostazioni dell'app. Puoi anche presentare reclamo al Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it">garanteprivacy.it</a>).</p>
         <h2>Conservazione dati</h2>

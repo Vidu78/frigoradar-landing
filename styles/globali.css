@@ -1,0 +1,24 @@
+/* Bancarella: gli stessi colori e caratteri dell'app (pwa-app/src/index.css). */
+@font-face { font-family: Gabarito; src: url(/fonts/gabarito.woff2) format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: Manrope; src: url(/fonts/manrope.woff2) format("woff2"); font-weight: 200 800; font-display: swap; }
+
+:root {
+  --bosco: #164e37; --foglia: #1e5e43; --notte: #0f3c2a; --riga: #2f6e52;
+  --chiaro: #fbfaf3; --salvia: #c3d8c9; --menta: #2ecc71;
+  --pesca: #ffc29a; --pesca-ink: #3d1d08; --cartoncino: #fff8ee; --cartoncino-ink: #1a2e22; --rosso: #b3261e;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font-family: Manrope, system-ui, sans-serif; line-height: 1.55; color: var(--cartoncino-ink); background: var(--chiaro); }
+h1, h2, h3 { font-family: Gabarito, system-ui, sans-serif; line-height: 1.1; text-wrap: balance; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid #ffe08a; outline-offset: 3px; border-radius: 4px; }
+main a:focus-visible { outline-color: currentColor; }
+
+.testata { background: var(--bosco); color: var(--chiaro); }
+.testata > div, .piede > div { max-width: 1120px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; gap: 8px 20px; flex-wrap: wrap; }
+.testata a { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; text-decoration: none; font-weight: 700; }
+.testata .marchio { font: 800 1.35rem Gabarito, system-ui, sans-serif; }
+.piede { background: var(--notte); color: var(--salvia); font-size: 0.9375rem; }
+.piede > div { justify-content: flex-start; padding-block: 24px; }
+.piede a, .piede button { display: inline-flex; align-items: center; min-height: 44px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }
